@@ -29,8 +29,8 @@ except Exception as e:
     print(f"Error loading text generation model: {e}")
 
 try:
-    summarization_tokenizer = AutoTokenizer.from_pretrained("facebook/bart-large-cnn")
-    summarization_model = AutoModelForSeq2SeqLM.from_pretrained("facebook/bart-large-cnn")
+    summarization_tokenizer = AutoTokenizer.from_pretrained("sshleifer/distilbart-cnn-12-6")
+    summarization_model = AutoModelForSeq2SeqLM.from_pretrained("sshleifer/distilbart-cnn-12-6")
 except Exception as e:
     print(f"Error loading summarization model: {e}")
 
